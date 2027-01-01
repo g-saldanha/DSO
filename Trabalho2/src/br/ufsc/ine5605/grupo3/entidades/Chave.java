@@ -11,7 +11,7 @@ import br.ufsc.ine5605.grupo3.controladores.ControladorPrincipal;
  *
  * @author 08801473931
  */
-public class Chave {
+public class Chave implements java.io.Serializable {
     private String placa;
 	private boolean isAlugada;
 	

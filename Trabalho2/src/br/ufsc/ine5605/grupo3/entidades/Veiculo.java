@@ -9,7 +9,7 @@ package br.ufsc.ine5605.grupo3.entidades;
  *
  * @author Caio
  */
-public class Veiculo {
+public class Veiculo implements java.io.Serializable {
 	private String placa;
 	private String modelo;
 	private String marca;

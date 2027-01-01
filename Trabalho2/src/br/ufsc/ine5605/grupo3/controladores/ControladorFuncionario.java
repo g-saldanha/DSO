@@ -24,8 +24,8 @@ public class ControladorFuncionario {
 	private static ControladorFuncionario instance;
 
 	private ControladorFuncionario() {
+		this.funcionarios = new FuncionarioDAO();
 		this.telaFuncionarios = new TelaFuncionarios();
-
 	}
 
 	public static ControladorFuncionario getInstance() {
@@ -63,11 +63,11 @@ public class ControladorFuncionario {
 
 	public void excluiFuncionario(Funcionario funcionario) {
 		if (funcionario != null) {
-			if(funcionario.getChave() == null){
+			if(funcionario.getChave() != null){
 				System.out.println("Funcionario com chave não pode ser excluido");
 				return;
 			}
-			this.funcionarios.remove(funcionario.getNumeroMatricula());
+			this.funcionarios.remove(funcionario);
 		}
 	}
 

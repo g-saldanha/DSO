@@ -101,6 +101,6 @@ public class FuncionarioDAO {
 	}
 
     public boolean isEmpty() {
-        return false;
+        return this.cacheFuncionarios.isEmpty();
     }
 }

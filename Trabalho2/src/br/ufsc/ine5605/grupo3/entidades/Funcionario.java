@@ -12,7 +12,7 @@ import java.util.List;
  *
  * @author Caio
  */
-public class Funcionario {
+public class Funcionario implements java.io.Serializable {
 	private Integer numeroMatricula;
 	private String nome;
 	private Integer dataNascimento;
