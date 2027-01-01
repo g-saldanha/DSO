@@ -1,11 +1,36 @@
-# DSO
-# Desenvolvimento de Sistemas Orientados a Objetos
+# Claviculário: controle de chaves e veículos
 
-Objetivo Geral:
- - Capacitar os estudantes a desenvolver sistemas utilizando técnicas da programação orientada a objetos e arcabouços básicos de software
- 
-Objetivos Especficos:
- -  Compreender os principais conceitos sobre orientação a objetos em sistemas de informação;
- -  Aprender técnicas de reuso de software;
- -  Dominar a utilização de arcabouços básicos de software;
- -  Saber implementar sistemas empregando os conceitos da orientação a objetos.
+Aplicação desktop em Java para controlar quem retira e devolve as chaves dos veículos de uma empresa. Trabalho em grupo da disciplina de Desenvolvimento de Sistemas Orientados a Objetos (INE5605), na UFSC, em 2017.
+
+## O que faz
+
+- Cadastra funcionários e veículos (carro, moto e caminhonete)
+- Registra a retirada e a devolução de chaves
+- Mostra o histórico de acessos
+- Guarda os funcionários em arquivo, por serialização
+
+## Organização
+
+O código fica em `Trabalho2/src`, no pacote `br.ufsc.ine5605.grupo3`:
+
+| Pacote | Conteúdo |
+|---|---|
+| `entidades` | Funcionário, veículos, chave e registro |
+| `controladores` | Regras e acesso aos dados |
+| `apresentacao` | Telas em modo texto |
+| `apresentacaoJFrame` | Telas em Swing |
+
+## Como executar
+
+Com o JDK 8 ou mais novo:
+
+```bash
+mkdir -p out
+find Trabalho2/src -name '*.java' > fontes.txt
+javac -encoding UTF-8 -d out @fontes.txt
+java -cp out br.ufsc.ine5605.grupo3.controladores.Claviculario
+```
+
+## Também neste repositório
+
+`TCC_multiAspectClustering.ipynb` é um notebook de estudo sobre agrupamento de trajetórias com múltiplos aspectos, com dados do Foursquare. Usa Python, pandas, scikit-learn e Plotly. Os dados não estão incluídos.
